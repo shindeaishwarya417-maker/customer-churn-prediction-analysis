@@ -6,7 +6,7 @@
 
 CARE (Customer Analytics and Retention Engine) is a customer analytics project developed to identify customers who are likely to leave a telecom service.
 
-The project uses Data Analytics, SQL, Machine Learning, and Explainable AI concepts to understand customer behaviour, predict churn risk, and provide retention recommendations.
+The project combines Data Analytics, SQL, Machine Learning, and Explainable AI concepts to understand customer behaviour, predict churn risk, and provide retention recommendations.
 
 A Streamlit web application allows users to enter customer details and receive churn predictions.
 
@@ -102,9 +102,25 @@ The CARE Streamlit application provides:
 - Churn probability display.
 - Customer risk classification.
 - Retention recommendations.
-- Explainable AI feature importance visualization.
+- Feature importance visualization.
 
-## 10. Retention Recommendations
+## 10. CARE Application Screenshots
+
+The following screenshots demonstrate the CARE application's interface and functionality.
+
+![CARE Application Screenshot 1](images/Screenshot%202026-12-13%20102506.png)
+
+![CARE Application Screenshot 2](images/Screenshot%202026-12-13%20102529.png)
+
+![CARE Application Screenshot 3](images/Screenshot%202026-12-13%20102600.png)
+
+![CARE Application Screenshot 4](images/Screenshot%202026-12-13%20102610.png)
+
+![CARE Application Screenshot 5](images/Screenshot%202026-12-13%20102625.png)
+
+![CARE Application Screenshot 6](images/Screenshot%202026-12-13%20102639.png)
+
+## 11. Retention Recommendations
 
 Based on the predicted customer risk category, CARE provides suggestions to help businesses improve customer retention.
 
@@ -115,7 +131,7 @@ Examples include:
 - Personalized retention offers.
 - Proactive customer support.
 
-## 11. Project Structure
+## 12. Project Structure
 
 ```text
 customer-churn-prediction-analysis/
@@ -136,12 +152,12 @@ customer-churn-prediction-analysis/
 └── requirements.txt
 ```
 
-## 12. How to Run the Project
+## 13. How to Run the Project
 
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/shindeaishwarya417-maker/customer-churn-prediction-analysis.git
 ```
 
 ### Step 2: Open the Project Folder
@@ -164,11 +180,11 @@ python -m streamlit run app.py
 
 The CARE application will open in your web browser.
 
-## 13. Project Outcome
+## 14. Project Outcome
 
 CARE demonstrates how Data Analytics and Machine Learning can be combined to understand customer churn behaviour, predict customer risk, and support business retention decisions through an interactive application.
 
-## 14. Future Enhancements
+## 15. Future Enhancements
 
 - Improve model performance through additional experimentation.
 - Explore advanced Machine Learning algorithms.
@@ -176,7 +192,7 @@ CARE demonstrates how Data Analytics and Machine Learning can be combined to und
 - Enhance dashboard analytics.
 - Deploy the application online.
 
-## 15. Author
+## 16. Author
 
 **Aishwarya Shinde**
 
